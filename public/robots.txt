@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /editor/
+Disallow: /dashboard/
+
+Sitemap: {{ config('app.url') }}/sitemap.xml
